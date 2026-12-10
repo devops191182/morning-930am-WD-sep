@@ -10,7 +10,7 @@
     ami_id: "ami-0d23bcc496f71e613" # Replace with a valid AMI ID for your region
     key_name: "prakash-mum"           # Replace with your existing EC2 Key Pair name
     vpc_subnet_id: "subnet-0426c2ab1d09da4aa" # Replace with your target Subnet ID
-    security_group: "mysql-rds-sg"
+    security_group: "launch-wizard-7"
 
   tasks:
     - name: Launch EC2 instance
