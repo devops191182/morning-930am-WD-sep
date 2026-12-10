@@ -15,7 +15,7 @@
   tasks:
     - name: Launch EC2 instance
       amazon.aws.ec2_instance:
-        name: "first-cicd-srv"
+        name: "database-srv"
         region: "{{ aws_region }}"
         key_name: "{{ key_name }}"
         vpc_subnet_id: "{{ vpc_subnet_id }}"
